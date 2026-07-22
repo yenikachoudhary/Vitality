@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitality</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <header>
+            <h1>VITALITY</h1>
+            <p>Understand your body better</p>
+            <button class="mode-btn">🌙</button>
+        </header>
+
+        <main class="calculator">
+            <h2>BMI CALCULATOR</h2>
+        
+            <div class="units">
+                <button type="button" class="unit-btn active">Metric</button>
+                <button type="button" class="unit-btn">Imperial</button>
+            </div>
+
+            <form class="bmi-form">
+                
+                <div class="input-control">
+                    <label>Gender</label>
+                    <div class="gender-selector">
+                        <button type="button" class="gender-btn active">Male</button>
+                        <button type="button" class="gender-btn">Female</button>
+                    </div>
+                </div>
+
+                <div class="input-control">
+                    <label for="height-input">Height (cm)</label>
+                    <input type="number" id="height-input" placeholder="e.g., 170" required>
+                    <span class="error-message" id="height-error"></span>
+                </div>
+
+                <div class="input-control">
+                    <label for="wt-input">Weight (kg)</label>
+                    <input type="number" id="wt-input" placeholder="e.g., 65" required>
+                    <span class="error-message" id="wt-error"></span>
+                </div>
+
+                <button type="submit" id="calculate-btn">CALCULATE BMI</button>
+            </form>
+
+            
+            <div class="result-display" >
+                <h3 id="result-bmi">--</h3>
+                <p id="result-category">--</p>
+            </div>
+
+            <div class="history-section">
+                <div>
+                    <h3>History</h3>
+                    <button id="clear-history-btn">Clear All</button>
+                </div>
+                <ul id="history-list"></ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
