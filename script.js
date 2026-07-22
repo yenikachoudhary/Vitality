@@ -1,4 +1,3 @@
-// 1. DYNAMIC COMPONENT INTERFACES (Theme, Units, Genders)
 document.querySelector('.mode-btn').addEventListener('click', (e) => {
     const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
     document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
