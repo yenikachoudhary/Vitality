@@ -2,8 +2,6 @@
 
 A clean, responsive, and adaptive personal health dashboard built using semantic HTML5, custom-themed CSS variables, and native modern vanilla JavaScript.
 
-## 🚀 Live Demo
-*(You can paste your live GitHub Pages link here once it is hosted!)*
 
 ## ✨ Key Features
 - **Adaptive Theme Engine**: Instantly toggles between light and dark modes manually using the interface switcher.
